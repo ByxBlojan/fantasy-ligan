@@ -3535,5 +3535,383 @@
     "inCost": 5.9,
     "out": "Lindberg",
     "outCost": 5.8
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.735493Z",
+    "in": "Haksabanovic",
+    "inCost": 9.7,
+    "out": "Lindberg",
+    "outCost": 8.6
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.735401Z",
+    "in": "Carneil",
+    "inCost": 5.4,
+    "out": "Magnusson",
+    "outCost": 5.2
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.735310Z",
+    "in": "Madjed",
+    "inCost": 9.1,
+    "out": "Bjerkebo",
+    "outCost": 9.1
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.735219Z",
+    "in": "Strand",
+    "inCost": 4.4,
+    "out": "H. Magnusson",
+    "outCost": 4.4
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.735124Z",
+    "in": "Boman",
+    "inCost": 4.3,
+    "out": "Castegren",
+    "outCost": 4.9
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.735030Z",
+    "in": "Stryger Larsen",
+    "inCost": 6.3,
+    "out": "J. Karlsson",
+    "outCost": 4.8
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.734933Z",
+    "in": "Pålsson",
+    "inCost": 5,
+    "out": "Winther",
+    "outCost": 6.4
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.734830Z",
+    "in": "Rahm",
+    "inCost": 4,
+    "out": "Igonen",
+    "outCost": 4.5
+  },
+  {
+    "manager": "Alle",
+    "gw": 30,
+    "time": "2026-11-29T10:59:25.734691Z",
+    "in": "Rönning",
+    "inCost": 4.5,
+    "out": "Pettersson",
+    "outCost": 5.2
+  },
+  {
+    "manager": "Erik",
+    "gw": 30,
+    "time": "2026-11-29T13:11:22.095627Z",
+    "in": "Carneil",
+    "inCost": 5.4,
+    "out": "Hansen",
+    "outCost": 7.3
+  },
+  {
+    "manager": "Erik",
+    "gw": 30,
+    "time": "2026-11-29T13:11:22.091620Z",
+    "in": "Busanello",
+    "inCost": 7.3,
+    "out": "H. Magnusson",
+    "outCost": 4.4
+  },
+  {
+    "manager": "Hellman",
+    "gw": 30,
+    "time": "2026-11-29T13:12:24.074674Z",
+    "in": "Haksabanovic",
+    "inCost": 9.7,
+    "out": "Persson",
+    "outCost": 7.2
+  },
+  {
+    "manager": "Hellman",
+    "gw": 30,
+    "time": "2026-11-29T13:12:24.072448Z",
+    "in": "Pålsson",
+    "inCost": 5,
+    "out": "H. Magnusson",
+    "outCost": 4.5
+  },
+  {
+    "manager": "Josef",
+    "gw": 30,
+    "time": "2026-11-29T11:36:37.334643Z",
+    "in": "Nnamani",
+    "inCost": 4.2,
+    "out": "Svanbäck",
+    "outCost": 8
+  },
+  {
+    "manager": "Josef",
+    "gw": 30,
+    "time": "2026-11-29T11:36:37.334454Z",
+    "in": "Haksabanovic",
+    "inCost": 9.7,
+    "out": "W. Andersson",
+    "outCost": 3.8
+  },
+  {
+    "manager": "Josef",
+    "gw": 30,
+    "time": "2026-11-29T11:36:37.334261Z",
+    "in": "Rosengren",
+    "inCost": 7.5,
+    "out": "Lindberg",
+    "outCost": 8.5
+  },
+  {
+    "manager": "Josef",
+    "gw": 30,
+    "time": "2026-11-29T11:36:37.334050Z",
+    "in": "Stryger Larsen",
+    "inCost": 6.3,
+    "out": "Johansson",
+    "outCost": 5.8
+  },
+  {
+    "manager": "Josef",
+    "gw": 30,
+    "time": "2026-11-29T11:36:37.330810Z",
+    "in": "Styffe",
+    "inCost": 4.2,
+    "out": "Hult",
+    "outCost": 6.2
+  },
+  {
+    "manager": "Lindmark",
+    "gw": 30,
+    "time": "2026-11-29T13:22:30.174985Z",
+    "in": "Uneken",
+    "inCost": 7.6,
+    "out": "Bergström",
+    "outCost": 6.2
+  },
+  {
+    "manager": "Lindmark",
+    "gw": 30,
+    "time": "2026-11-29T13:22:30.174878Z",
+    "in": "Ascone",
+    "inCost": 5.1,
+    "out": "Hove",
+    "outCost": 7.3
+  },
+  {
+    "manager": "Lindmark",
+    "gw": 30,
+    "time": "2026-11-29T13:22:30.174766Z",
+    "in": "Bjerkebo",
+    "inCost": 9.1,
+    "out": "Lindberg",
+    "outCost": 8.7
+  },
+  {
+    "manager": "Lindmark",
+    "gw": 30,
+    "time": "2026-11-29T13:22:30.174659Z",
+    "in": "Stryger Larsen",
+    "inCost": 6.3,
+    "out": "Zandén",
+    "outCost": 5.1
+  },
+  {
+    "manager": "Lindmark",
+    "gw": 30,
+    "time": "2026-11-29T13:22:30.174548Z",
+    "in": "Une",
+    "inCost": 5.4,
+    "out": "Castegren",
+    "outCost": 4.9
+  },
+  {
+    "manager": "Lindmark",
+    "gw": 30,
+    "time": "2026-11-29T13:22:30.174399Z",
+    "in": "Pettersson",
+    "inCost": 5.3,
+    "out": "Nordfeldt",
+    "outCost": 5.3
+  },
+  {
+    "manager": "Magnus",
+    "gw": 30,
+    "time": "2026-11-29T10:53:46.485186Z",
+    "in": "Simmelhack",
+    "inCost": 6.5,
+    "out": "Lien",
+    "outCost": 9.9
+  },
+  {
+    "manager": "Magnus",
+    "gw": 30,
+    "time": "2026-11-29T10:53:46.484983Z",
+    "in": "Bjerkebo",
+    "inCost": 9.1,
+    "out": "Hansen",
+    "outCost": 7.4
+  },
+  {
+    "manager": "Magnus",
+    "gw": 30,
+    "time": "2026-11-29T10:53:46.481572Z",
+    "in": "Stryger Larsen",
+    "inCost": 6.3,
+    "out": "Hilvenius",
+    "outCost": 4.7
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T13:19:45.209114Z",
+    "in": "Taonsa",
+    "inCost": 6.1,
+    "out": "Sana",
+    "outCost": 6.2
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T13:19:45.209005Z",
+    "in": "Kouame",
+    "inCost": 6,
+    "out": "Rosengren",
+    "outCost": 7.5
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T13:19:45.208862Z",
+    "in": "Stryger Larsen",
+    "inCost": 6.3,
+    "out": "Tenho",
+    "outCost": 6
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T13:15:15.958705Z",
+    "in": "Haksabanovic",
+    "inCost": 9.7,
+    "out": "Madjed",
+    "outCost": 9.1
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.734096Z",
+    "in": "Diego García",
+    "inCost": 7.3,
+    "out": "Lindgren",
+    "outCost": 8.3
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.734004Z",
+    "in": "Sana",
+    "inCost": 6.2,
+    "out": "Kouame",
+    "outCost": 6
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733913Z",
+    "in": "Rosengren",
+    "inCost": 7.5,
+    "out": "Magnusson",
+    "outCost": 5.2
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733821Z",
+    "in": "Madjed",
+    "inCost": 9.1,
+    "out": "Bjerkebo",
+    "outCost": 9.1
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733721Z",
+    "in": "Diatara",
+    "inCost": 4.5,
+    "out": "Wallentin",
+    "outCost": 3.8
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733627Z",
+    "in": "Tenho",
+    "inCost": 6,
+    "out": "Une",
+    "outCost": 5.3
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733530Z",
+    "in": "Gregor",
+    "inCost": 4.7,
+    "out": "Hilvenius",
+    "outCost": 4.6
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733433Z",
+    "in": "Boman",
+    "inCost": 4.3,
+    "out": "Winther",
+    "outCost": 6.4
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733328Z",
+    "in": "Rahm",
+    "inCost": 4,
+    "out": "Brolin",
+    "outCost": 4.5
+  },
+  {
+    "manager": "Manne",
+    "gw": 30,
+    "time": "2026-11-29T11:08:00.733189Z",
+    "in": "Rönning",
+    "inCost": 4.5,
+    "out": "Celic",
+    "outCost": 5.2
+  },
+  {
+    "manager": "Oliver",
+    "gw": 30,
+    "time": "2026-11-29T10:42:53.607123Z",
+    "in": "Rönning",
+    "inCost": 4.5,
+    "out": "Pettersson",
+    "outCost": 5.1
   }
 ]
