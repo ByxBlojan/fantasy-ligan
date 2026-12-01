@@ -9,19 +9,19 @@
   },
   {
     "manager": "Josef",
-    "fria": 4
+    "fria": 0
   },
   {
     "manager": "Magnus",
-    "fria": 4
-  },
-  {
-    "manager": "Erik",
     "fria": 2
   },
   {
+    "manager": "Erik",
+    "fria": 1
+  },
+  {
     "manager": "Hellman",
-    "fria": 3
+    "fria": 2
   },
   {
     "manager": "Manne",
@@ -29,6 +29,6 @@
   },
   {
     "manager": "Lindmark",
-    "fria": 2
+    "fria": 3
   }
 ]
